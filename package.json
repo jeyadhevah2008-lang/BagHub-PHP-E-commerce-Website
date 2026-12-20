@@ -1,0 +1,9 @@
+{
+  "name": "baghub-dev-launcher",
+  "private": true,
+  "description": "Zero-dependency local dev launcher for the BagHub plain PHP + MySQL website.",
+  "scripts": {
+    "dev": "node dev.js",
+    "start": "node dev.js"
+  }
+}
